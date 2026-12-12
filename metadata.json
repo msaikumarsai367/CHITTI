@@ -1,0 +1,6 @@
+{
+  "name": "Chitti Pool Ledger",
+  "description": "Transparent monthly shares, loan tracking, OTP verification, and payment portal for Chitti groups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

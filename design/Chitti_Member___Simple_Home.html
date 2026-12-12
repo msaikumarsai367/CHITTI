@@ -1,0 +1,592 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitti Member — Simple Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e1a56758118c2a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006C4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#82F5C1',
+        'light-on-secondary-container': '#005137',
+        'light-tertiary': '#692400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F3400',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B23',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E4',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FE',
+        'light-surface-container': '#F0ECF8',
+        'light-surface-container-high': '#EAE6F3',
+        'light-surface-container-highest': '#E4E1ED',
+        'light-on-surface': '#1B1B23',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFB',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#68DBA9',
+        'dark-on-secondary': '#003825',
+        'dark-secondary-container': '#25A475',
+        'dark-on-secondary-container': '#002114',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-tertiary-container': '#8F3400',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1ED',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D15',
+        'dark-surface-container-low': '#1B1B23',
+        'dark-surface-container': '#1F1F27',
+        'dark-surface-container-high': '#2A2932',
+        'dark-surface-container-highest': '#35343D',
+        'dark-on-surface': '#E4E1ED',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#E4E1ED',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#5148D7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Clean Member Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">My Chitti Passbook</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Started 15/04/2025 • 16 Members</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <label class="inline-flex items-center gap-gutter-sm">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Viewing as</span>
+          <select id="member-switch" onchange="switchMember()" class="px-gutter-md py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded font-label text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="Lakshmi Devi|5000|false">Lakshmi Devi (₹5,000 Loan)</option>
+            <option value="Suresh Babu|0|true">Suresh Babu (No Loan • Paid)</option>
+            <option value="Anitha Reddy|8000|false">Anitha Reddy (₹8,000 Loan)</option>
+            <option value="Meena Kumari|0|false">Meena Kumari (No Loan • Pending)</option>
+          </select>
+        </label>
+        <a href="../chitti-login-split/ChittiLoginSplit.html" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface-variant hover:bg-light-surface-container-high">Sign Out</a>
+      </div>
+    </header>
+
+    <!-- Simple Centered Content -->
+    <main class="flex-1 max-w-4xl w-full mx-auto p-gutter-xl pb-24 flex flex-col gap-gutter-xl">
+
+      <!-- 0. Big Time & Monthly Payment Reminder -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg" aria-label="Current time and monthly reminder">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">schedule</span>
+            <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant uppercase tracking-wider">Current Time</span>
+          </div>
+          <p id="big-clock" class="font-mono font-bold text-4xl sm:text-5xl tracking-tight text-light-on-surface tabular-nums">11:57:33 AM</p>
+          <p id="big-date" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Friday, 11 Dec 2026</p>
+        </div>
+
+        <div class="flex flex-col md:items-end gap-gutter-sm border-t md:border-t-0 md:border-l border-light-outline-variant pt-gutter-md md:pt-0 md:pl-gutter-xl">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-error" aria-hidden="true">notifications_active</span>
+            <span id="reminder-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">15th Chitti Payment Reminder</span>
+          </div>
+          <p id="due-countdown" class="font-mono font-semibold text-2xl sm:text-3xl text-light-primary tabular-nums">03d : 12h : 02m : 27s</p>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="reminder-subtext" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Time left before 15/12/2026</span>
+            <button id="reminder-toggle-btn" type="button" onclick="toggleReminder()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm transition-colors duration-state-change hover:bg-light-surface-container-high">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">alarm_on</span>
+              <span id="reminder-toggle-label">Reminder On (9:00 AM)</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Hero Action Card: What to Pay This Month -->
+      <section class="bg-light-surface-container-lowest border border-light-primary rounded-md p-gutter-xl flex flex-wrap items-center justify-between gap-gutter-xl" aria-label="This month payment due">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span id="due-pill" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-body-sm">Due on 15/12/2026</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4 days left</span>
+          </div>
+          <p id="due-amount" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface tabular-nums">₹350</p>
+          <p id="due-breakdown" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">₹200 Monthly Share + ₹150 Loan Interest</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+          <a id="pay-now-btn" href="../chitti-payment-method/ChittiPaymentMethod.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+            <span id="pay-btn-label" data-design-text-token="label-lg">Pay ₹350 Now</span>
+          </a>
+          <a id="pay-full-btn" href="../chitti-payment-method/ChittiPaymentMethod.html?mode=full" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md bg-light-secondary text-light-on-secondary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">task_alt</span>
+            <span id="pay-full-label" data-design-text-token="label-lg">Pay Full ₹5,350 (Loan + Int.)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Three Simple Summary Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch" aria-label="Simple summary">
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">My Total Savings</span>
+            <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">savings</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹4,300</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">₹500 start + 19 months × ₹200</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">My Active Loan</span>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">request_quote</span>
+          </div>
+          <p id="my-loan-amount" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹5,000</p>
+          <p id="my-loan-note" data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary tabular-nums">Full payoff: ₹5,350 (with share)</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly Reminder</span>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">notifications_active</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">15th</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fixed ₹200 + ₹30/₹1k interest</p>
+        </article>
+      </section>
+
+      <!-- 2b. Chitti Total Money, Monthly Money & Interest Overview -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch" aria-label="Chitti total money, monthly money, and interest">
+        <article class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Chitti Money</span>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">account_balance</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹88,970</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">16 members • ₹86,040 prior + ₹2,930 now</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly Chitti Money</span>
+            <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">calendar_month</span>
+          </div>
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹4,640</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">₹3,200 shares + ₹1,440 group interest</p>
+        </article>
+
+        <article class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">My Monthly Interest</span>
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">percent</span>
+          </div>
+          <p id="my-monthly-interest" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹150</p>
+          <p id="my-monthly-interest-note" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">₹30 / ₹1,000 on ₹5,000 loan</p>
+        </article>
+      </section>
+
+      <!-- 3. My Profile & KYC Documents -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="My profile and documents">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">My Profile &amp; Documents</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Keep your mobile number, Gmail, and KYC documents updated for Chitti notices.</p>
+          </div>
+          <span id="profile-kyc-badge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified_user</span>
+            <span>KYC Verified</span>
+          </span>
+        </div>
+
+        <form onsubmit="saveMemberProfile(event)" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Mobile Number</span>
+            <input id="profile-phone" type="tel" value="+91 98480 11002" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Gmail Address</span>
+            <input id="profile-gmail" type="email" value="lakshmi.devi@gmail.com" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+            <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">badge</span>
+                <div>
+                  <p class="font-label text-body-md text-light-on-surface">Aadhaar Card</p>
+                  <p id="doc-aadhaar-status" class="font-body text-body-sm text-light-secondary">Verified •••• 4821</p>
+                </div>
+              </div>
+              <label class="cursor-pointer px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface hover:bg-light-surface-container-high">
+                <span>Upload</span>
+                <input type="file" class="sr-only" onchange="handleDocUpload(&#39;Aadhaar Card&#39;, this)">
+              </label>
+            </div>
+
+            <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">description</span>
+                <div>
+                  <p class="font-label text-body-md text-light-on-surface">PAN / Chitti Agreement</p>
+                  <p id="doc-pan-status" class="font-body text-body-sm text-light-secondary">Signed &amp; Verified</p>
+                </div>
+              </div>
+              <label class="cursor-pointer px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface hover:bg-light-surface-container-high">
+                <span>Upload</span>
+                <input type="file" class="sr-only" onchange="handleDocUpload(&#39;PAN / Chitti Agreement&#39;, this)">
+              </label>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span id="profile-save-status" class="font-body text-body-sm text-light-on-surface-variant">Admin notices are sent to this mobile number &amp; Gmail.</span>
+            <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-xs bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+              <span>Save Profile</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 4. Simple Recent Payments List -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col" aria-label="My recent payments">
+        <div class="p-gutter-lg border-b border-light-outline-variant flex items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">My Recent Payments</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All your past monthly payments are settled till 15/11/2026.</p>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">20 PAID</span>
+        </div>
+
+        <div id="recent-list" class="divide-y divide-light-outline-variant">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div>
+              <p class="font-label text-body-md text-light-on-surface">15/11/2026 — Monthly Share &amp; Interest</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Paid via UPI</p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-label-lg text-light-on-surface tabular-nums">₹350</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Paid</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div>
+              <p class="font-label text-body-md text-light-on-surface">15/10/2026 — Monthly Share &amp; Interest</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Paid via UPI</p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-label-lg text-light-on-surface tabular-nums">₹350</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Paid</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div>
+              <p class="font-label text-body-md text-light-on-surface">15/09/2026 — Monthly Share &amp; Interest</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Paid via Cash</p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-label-lg text-light-on-surface tabular-nums">₹350</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Paid</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div>
+              <p class="font-label text-body-md text-light-on-surface">15/04/2025 — Opening Chitti Fee</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Group start payment</p>
+            </div>
+            <div class="flex items-center gap-gutter-md">
+              <span class="font-mono text-label-lg text-light-on-surface tabular-nums">₹500</span>
+              <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Paid</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    var reminderEnabled = true;
+    var currentMemberPaid = false;
+
+    function formatINR(n) {
+      return '₹' + n.toLocaleString('en-IN');
+    }
+
+    function pad2(n) {
+      return n < 10 ? '0' + n : String(n);
+    }
+
+    function updateClockAndCountdown() {
+      var now = new Date();
+      var hours = now.getHours();
+      var ampm = hours >= 12 ? 'PM' : 'AM';
+      var h12 = hours % 12 || 12;
+      document.getElementById('big-clock').textContent =
+        pad2(h12) + ':' + pad2(now.getMinutes()) + ':' + pad2(now.getSeconds()) + ' ' + ampm;
+
+      document.getElementById('big-date').textContent = now.toLocaleDateString('en-IN', {
+        weekday: 'long',
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric'
+      });
+
+      var targetYear = now.getFullYear();
+      var targetMonth = now.getMonth();
+      if (currentMemberPaid || now.getDate() > 15) {
+        targetMonth += 1;
+        if (targetMonth > 11) {
+          targetMonth = 0;
+          targetYear += 1;
+        }
+      }
+      var dueTarget = new Date(targetYear, targetMonth, 15, 23, 59, 59);
+      var diffMs = Math.max(0, dueTarget.getTime() - now.getTime());
+      var totalSec = Math.floor(diffMs / 1000);
+      var days = Math.floor(totalSec / 86400);
+      var hrs = Math.floor((totalSec % 86400) / 3600);
+      var mins = Math.floor((totalSec % 3600) / 60);
+      var secs = totalSec % 60;
+
+      document.getElementById('due-countdown').textContent =
+        pad2(days) + 'd : ' + pad2(hrs) + 'h : ' + pad2(mins) + 'm : ' + pad2(secs) + 's';
+
+      var targetDateStr = '15/' + pad2(targetMonth + 1) + '/' + targetYear;
+      document.getElementById('reminder-subtext').textContent = currentMemberPaid
+        ? 'Paid this month • Next due ' + targetDateStr
+        : 'Time left before ' + targetDateStr;
+    }
+
+    function toggleReminder() {
+      reminderEnabled = !reminderEnabled;
+      var btn = document.getElementById('reminder-toggle-btn');
+      var label = document.getElementById('reminder-toggle-label');
+      var icon = btn.querySelector('.material-symbols-outlined');
+
+      if (reminderEnabled) {
+        btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm transition-colors duration-state-change hover:bg-light-surface-container-high';
+        icon.textContent = 'alarm_on';
+        label.textContent = 'Reminder On (9:00 AM)';
+      } else {
+        btn.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface-variant font-label text-body-sm transition-colors duration-state-change hover:bg-light-surface-container-highest';
+        icon.textContent = 'alarm_off';
+        label.textContent = 'Reminder Paused';
+      }
+    }
+
+    var memberProfiles = {
+      'Lakshmi Devi': { phone: '+91 98480 11002', gmail: 'lakshmi.devi@gmail.com', aadhaar: 'Verified •••• 4821', pan: 'Signed & Verified' },
+      'Suresh Babu': { phone: '+91 98480 11003', gmail: 'suresh.babu@gmail.com', aadhaar: 'Verified •••• 7310', pan: 'Signed & Verified' },
+      'Anitha Reddy': { phone: '+91 98480 11004', gmail: 'anitha.reddy@gmail.com', aadhaar: 'Verified •••• 2945', pan: 'Signed & Verified' },
+      'Meena Kumari': { phone: '+91 98480 11008', gmail: 'meena.kumari@gmail.com', aadhaar: 'Verified •••• 6152', pan: 'Upload Needed' }
+    };
+
+    function saveMemberProfile(e) {
+      e.preventDefault();
+      var parts = document.getElementById('member-switch').value.split('|');
+      var name = parts[0];
+      var phone = document.getElementById('profile-phone').value.trim();
+      var gmail = document.getElementById('profile-gmail').value.trim();
+      if (!memberProfiles[name]) memberProfiles[name] = { aadhaar: 'Verified', pan: 'Signed' };
+      memberProfiles[name].phone = phone;
+      memberProfiles[name].gmail = gmail;
+      document.getElementById('profile-save-status').textContent = 'Saved ' + phone + ' & ' + gmail + ' for admin notices.';
+    }
+
+    function handleDocUpload(docName, input) {
+      if (!input.files || !input.files.length) return;
+      var fileName = input.files[0].name;
+      var parts = document.getElementById('member-switch').value.split('|');
+      var name = parts[0];
+      if (!memberProfiles[name]) memberProfiles[name] = {};
+      if (docName === 'Aadhaar Card') {
+        memberProfiles[name].aadhaar = 'Uploaded: ' + fileName;
+        document.getElementById('doc-aadhaar-status').textContent = 'Uploaded: ' + fileName;
+      } else {
+        memberProfiles[name].pan = 'Uploaded: ' + fileName;
+        document.getElementById('doc-pan-status').textContent = 'Uploaded: ' + fileName;
+      }
+      document.getElementById('profile-save-status').textContent = docName + ' updated (' + fileName + ').';
+    }
+
+    function switchMember() {
+      var parts = document.getElementById('member-switch').value.split('|');
+      var name = parts[0];
+      var loan = parseInt(parts[1], 10) || 0;
+      var paid = parts[2] === 'true';
+      currentMemberPaid = paid;
+      var interest = Math.round((loan / 1000) * 30);
+      var totalDue = 200 + interest;
+
+      var prof = memberProfiles[name] || { phone: '+91 98480 00000', gmail: 'member@gmail.com', aadhaar: 'Verified', pan: 'Verified' };
+      document.getElementById('profile-phone').value = prof.phone;
+      document.getElementById('profile-gmail').value = prof.gmail;
+      document.getElementById('doc-aadhaar-status').textContent = prof.aadhaar;
+      document.getElementById('doc-pan-status').textContent = prof.pan;
+      document.getElementById('profile-save-status').textContent = 'Admin notices are sent to this mobile number & Gmail.';
+
+      document.getElementById('due-amount').textContent = formatINR(totalDue);
+      document.getElementById('due-breakdown').textContent = loan > 0
+        ? '₹200 Monthly Share + ' + formatINR(interest) + ' Loan Interest'
+        : '₹200 Monthly Share (No active loan)';
+
+      document.getElementById('my-loan-amount').textContent = formatINR(loan);
+      document.getElementById('my-loan-note').textContent = loan > 0
+        ? 'Full payoff: ' + formatINR(loan + totalDue) + ' (with share)'
+        : 'No loan balance';
+
+      document.getElementById('my-monthly-interest').textContent = formatINR(interest);
+      document.getElementById('my-monthly-interest-note').textContent = loan > 0
+        ? '₹30 / ₹1,000 on ' + formatINR(loan) + ' loan'
+        : 'No active loan • ₹30 / ₹1,000 rate';
+
+      var pill = document.getElementById('due-pill');
+      var btn = document.getElementById('pay-now-btn');
+      var btnLabel = document.getElementById('pay-btn-label');
+      var fullBtn = document.getElementById('pay-full-btn');
+      var fullLabel = document.getElementById('pay-full-label');
+
+      if (paid) {
+        pill.className = 'inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm';
+        pill.textContent = 'Paid for 15/12/2026';
+        btn.hidden = true;
+        fullBtn.hidden = true;
+      } else {
+        pill.className = 'inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-body-sm';
+        pill.textContent = 'Due on 15/12/2026';
+        btn.hidden = false;
+        btnLabel.textContent = 'Pay ' + formatINR(totalDue) + ' Now';
+        if (loan > 0) {
+          fullBtn.hidden = false;
+          fullLabel.textContent = 'Pay Full ' + formatINR(loan + totalDue) + ' (Loan + Int.)';
+        } else {
+          fullBtn.hidden = true;
+        }
+      }
+
+      updateClockAndCountdown();
+    }
+
+    switchMember();
+    setInterval(updateClockAndCountdown, 1000);
+  </script>
+
+
+
+</body></html>

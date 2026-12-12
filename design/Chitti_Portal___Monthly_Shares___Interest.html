@@ -1,0 +1,1390 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitti Portal — Monthly Shares &amp; Interest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e1a56758118c2a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006C4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#82F5C1',
+        'light-on-secondary-container': '#005137',
+        'light-tertiary': '#692400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F3400',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B23',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E4',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FE',
+        'light-surface-container': '#F0ECF8',
+        'light-surface-container-high': '#EAE6F3',
+        'light-surface-container-highest': '#E4E1ED',
+        'light-on-surface': '#1B1B23',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFB',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#68DBA9',
+        'dark-on-secondary': '#003825',
+        'dark-secondary-container': '#25A475',
+        'dark-on-secondary-container': '#002114',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-tertiary-container': '#8F3400',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1ED',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D15',
+        'dark-surface-container-low': '#1B1B23',
+        'dark-surface-container': '#1F1F27',
+        'dark-surface-container-high': '#2A2932',
+        'dark-surface-container-highest': '#35343D',
+        'dark-on-surface': '#E4E1ED',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#E4E1ED',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#5148D7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Portal Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+        </div>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Chitti Admin Portal</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Started 15/04/2025 • 16 Members </p>
+        </div>
+      </div>
+
+      <!-- Fixed Rule Badges -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container text-light-on-surface border border-light-outline-variant rounded-full font-label text-body-sm">
+          <span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">flag</span>
+          <span data-design-text-token="body-sm">Start:  (15/04/2025)</span>
+        </span>
+        <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-full font-label text-body-sm">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">payments</span>
+          <span data-design-text-token="body-sm">Share: ₹200 / month</span>
+        </span>
+        <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container text-light-on-surface border border-light-outline-variant rounded-full font-label text-body-sm">
+          <span class="material-symbols-outlined text-[15px] text-light-primary" aria-hidden="true">percent</span>
+          <span data-design-text-token="body-sm">Interest: ₹30 / ₹1,000</span>
+        </span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="markAllPaid()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-high shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">done_all</span>
+          <span data-design-text-token="label-lg">Settle 15/12</span>
+        </button>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="switchAdminPage(&#39;loans&#39;); document.getElementById(&#39;new-member-name&#39;).focus();" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-lg">Add Member</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto p-gutter-xl pb-24 flex flex-col gap-gutter-xl">
+
+      <!-- 15th-of-Month Quick Reminder Banner -->
+      <section class="bg-light-surface-container-lowest border border-light-primary rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-lg" aria-label="15th monthly reminder">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications_active</span>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">15th Monthly Reminder</h2>
+              <span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Due 15/12/2026 • 4 days left</span>
+            </div>
+            <p id="reminder-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">6 members pending for 15/12/2026 (₹200 fixed share + ₹30/₹1,000 loan interest).</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+            <input id="auto-remind-toggle" type="checkbox" checked onchange="toggleAutoRemind()" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Auto-remind every 15th</span>
+          </label>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="send15thReminder()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Send 15th Reminder</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Admin Separate Pages Navigation -->
+      <nav class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md px-gutter-lg pt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md" aria-label="Admin portal pages">
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <button id="nav-ledger" type="button" onclick="switchAdminPage(&#39;ledger&#39;)" class="pb-gutter-sm border-b-2 border-light-primary font-label text-label-lg text-light-primary inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">table_rows</span>
+            <span>Member Ledger</span>
+          </button>
+          <button id="nav-months" type="button" onclick="switchAdminPage(&#39;months&#39;)" class="pb-gutter-sm border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span>All Months (21)</span>
+          </button>
+          <button id="nav-notices" type="button" onclick="switchAdminPage(&#39;notices&#39;)" class="pb-gutter-sm border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">campaign</span>
+            <span>Notices &amp; Passwords</span>
+          </button>
+          <button id="nav-loans" type="button" onclick="switchAdminPage(&#39;loans&#39;)" class="pb-gutter-sm border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+            <span>Loans &amp; Rules</span>
+          </button>
+        </div>
+
+        <label class="pb-gutter-sm inline-flex items-center gap-gutter-sm">
+          <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant">Viewing Month</span>
+          <select id="active-cycle-select" onchange="openMonthLedger(parseInt(this.value, 10))" class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded font-label text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></select>
+        </label>
+      </nav>
+
+      <!-- PAGE 1: Member Ledger (Current Month or Any Past Month in Same UI) -->
+      <div id="page-ledger" class="flex flex-col gap-gutter-xl">
+
+        <!-- Past Month Record Banner (shown when viewing #1-#20) -->
+        <div id="past-month-banner" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-md px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">history</span>
+            <p id="past-month-text" class="font-label text-body-md text-light-on-surface">Viewing past month record: 15/11/2026 (Cycle #20)</p>
+          </div>
+          <button type="button" onclick="openMonthLedger(21)" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container">Back to Current (15/12/2026)</button>
+        </div>
+
+        <!-- KPI Summary Row -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch" aria-label="Chitti summary metrics">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">1. Share Amount Collection</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">groups</span>
+            </div>
+            <p id="kpi-share-collected" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹2,000</p>
+            <p id="kpi-share-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">10 of 16 paid • ₹3,200 target</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">2. Interest Amount Collection</span>
+              <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">trending_up</span>
+            </div>
+            <p id="kpi-interest-collected" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹930</p>
+            <p id="kpi-interest-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">₹1,440 expected (₹30 / ₹1,000)</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3. This Month Collection</span>
+              <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">savings</span>
+            </div>
+            <p id="kpi-month-total" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹2,930</p>
+            <p id="kpi-month-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary tabular-nums">Share ₹2,000 + Interest ₹930</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">4. Total Collection Till Date</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">account_balance</span>
+            </div>
+            <p id="kpi-cumulative" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">₹88,970</p>
+            <p id="kpi-cumulative-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Till 15/12/2026 (₹86,040 prior)</p>
+          </article>
+        </section>
+
+        <!-- Full-Width Member Ledger Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col" aria-label="Member ledger">
+          <div id="members-panel" class="flex flex-col">
+            <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div>
+                <h2 id="ledger-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">15/12/2026 Collection Ledger</h2>
+                <p id="ledger-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">₹500 start (15/04/25) + 19 months × ₹200 = ₹4,300 paid till 15/11/2026. Due 15/12: ₹200 + ₹30/₹1k interest.</p>
+              </div>
+
+              <!-- Filter Pills -->
+              <div class="flex items-center gap-gutter-xs bg-light-surface-container p-gutter-xs rounded-full border border-light-outline-variant">
+                <button type="button" id="filter-all" onclick="setFilter(&#39;all&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm shadow-sm">All</button>
+                <button type="button" id="filter-pending" onclick="setFilter(&#39;pending&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm hover:text-light-on-surface">Pending</button>
+                <button type="button" id="filter-borrowers" onclick="setFilter(&#39;borrowers&#39;)" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm hover:text-light-on-surface">Borrowers</button>
+              </div>
+            </div>
+
+            <!-- Search & Default Payment Method Bar -->
+            <div class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="relative flex items-center w-full max-w-sm">
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+                <input id="ledger-search" type="search" oninput="renderLedger()" placeholder="Search member name..." class="w-full pl-9 pr-gutter-md py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <label class="inline-flex items-center gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant">Receiving via</span>
+                  <select id="default-payment-method" class="px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded font-label text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="UPI">UPI</option>
+                    <option value="Cash">Cash</option>
+                    <option value="Bank">Bank Transfer</option>
+                  </select>
+                </label>
+                <span id="visible-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">16 members</span>
+              </div>
+            </div>
+
+            <!-- Ledger Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                    <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant">Member</th>
+                    <th id="th-prior" class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant text-right">Paid Till 15/11</th>
+                    <th id="th-share" class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant text-right">15/12 Share</th>
+                    <th class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant text-right">Loan Taken</th>
+                    <th class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant text-right">Interest</th>
+                    <th class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant text-right">Total Due</th>
+                    <th class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant">Status</th>
+                    <th class="py-gutter-md px-gutter-sm font-label text-body-sm text-light-on-surface-variant">Method</th>
+                    <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="ledger-tbody" class="divide-y divide-light-outline-variant"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- PAGE 2: All Months Records (21) -->
+      <section id="page-months" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col" aria-label="All months records">
+        <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">All Months Records (Apr 2025 – Dec 2026)</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Click Open Ledger on any past month (e.g. 15/11/2026) to view and edit its 16-member records in the same ledger UI.</p>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">21 cycles</span>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <th class="py-gutter-md px-gutter-lg font-label text-body-sm text-light-on-surface-variant">Cycle</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant">Due Date</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant text-right">Share Collection</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant text-right">Interest Collection</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant text-right">This Month Total</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant text-right">Total Till Date</th>
+                <th class="py-gutter-md px-gutter-md font-label text-body-sm text-light-on-surface-variant">Status</th>
+                <th class="py-gutter-md px-gutter-lg font-label text-body-sm text-light-on-surface-variant text-right">Open</th>
+              </tr>
+            </thead>
+            <tbody id="months-tbody" class="divide-y divide-light-outline-variant"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- PAGE 3: Notices & User Passwords -->
+      <div id="page-notices" hidden class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-start">
+
+        <!-- Send Notice (Phone & Gmail) Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Send notice on phone and gmail">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Send Notice (Phone &amp; Gmail)</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Broadcast</span>
+          </div>
+
+          <form onsubmit="sendAdminNotice(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Send to</span>
+              <select id="notice-recipient" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="all">All 16 Members (At Once)</option>
+                <option value="pending">Pending Members Only</option>
+              </select>
+            </label>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                <input id="notice-via-phone" type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Phone / SMS</span>
+              </label>
+              <label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+                <input id="notice-via-gmail" type="checkbox" checked class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Gmail</span>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Notice message</span>
+              <textarea id="notice-message" rows="3" required class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">Chitti Notice: Monthly share ₹200 + loan interest is due on 15/12/2026. Please pay on time.</textarea>
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">campaign</span>
+              <span data-design-text-token="label-lg">Send Notice</span>
+            </button>
+          </form>
+
+          <div id="sent-notices-log" class="pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+            <p class="font-label text-body-sm text-light-on-surface-variant">Last sent: 15/12 reminder to all 16 members (Phone &amp; Gmail)</p>
+          </div>
+        </section>
+
+        <!-- User Password / PIN Control Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="User password and PIN control">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">User Password Control</h2>
+            <span id="pwd-status-badge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Active</span>
+          </div>
+
+          <form onsubmit="saveMemberPassword(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Select user</span>
+              <select id="pwd-member-select" onchange="loadSelectedMemberPassword()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Password / Security PIN</span>
+              <div class="flex items-center gap-gutter-xs">
+                <input id="pwd-new-input" type="text" required minlength="4" maxlength="16" value="4821" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <button type="button" onclick="generateRandomPin()" class="px-gutter-sm py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-primary hover:bg-light-surface-container-high shrink-0">Auto PIN</button>
+              </div>
+            </label>
+
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input id="pwd-locked-toggle" type="checkbox" class="rounded border-light-outline-variant text-light-error focus:ring-light-error">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Lock user login access</span>
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock_reset</span>
+              <span data-design-text-token="label-lg">Update Password</span>
+            </button>
+          </form>
+        </section>
+
+      </div>
+
+      <!-- PAGE 4: Loans & Money Rules -->
+      <div id="page-loans" hidden class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-start">
+
+        <!-- Admin Money Controls Card -->
+        <section class="bg-light-surface-container-lowest border border-light-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Admin money controls">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Admin Money Controls</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Live Edit</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant">Share (₹)</span>
+              <input id="rule-share" type="number" min="0" step="50" value="200" oninput="applyMoneyRules()" class="w-full px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant">Int / 1k (₹)</span>
+              <input id="rule-interest" type="number" min="0" step="5" value="30" oninput="applyMoneyRules()" class="w-full px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface-variant">Start (₹)</span>
+              <input id="rule-opening" type="number" min="0" step="100" value="500" oninput="applyMoneyRules()" class="w-full px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Edit rates above or click any Loan amount in the ledger to adjust money directly.</p>
+        </section>
+
+        <!-- Live Interest & Payoff Calculator Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Interest and payoff calculator">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Interest &amp; Payoff</h2>
+            <span id="calc-rate-badge" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">₹30 / ₹1,000</span>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Loan amount (₹)</span>
+            <input id="calc-loan" type="number" step="500" min="0" value="5000" oninput="updateCalculator()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fixed monthly share</span>
+              <span id="calc-share" data-design-text-token="body-md" class="font-mono text-body-md text-light-on-surface tabular-nums">₹200</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monthly interest (3%)</span>
+              <span id="calc-interest" data-design-text-token="body-md" class="font-mono text-body-md text-light-on-surface tabular-nums">₹150</span>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Monthly due (interest only)</span>
+              <span id="calc-total" data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">₹350</span>
+            </div>
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Full payoff next month</span>
+              <span id="calc-payoff" data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₹5,350</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Record New Loan Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Record new loan">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Record New Loan</h2>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Auto-calculates</span>
+          </div>
+
+          <form onsubmit="recordNewLoan(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Select member</span>
+              <select id="loan-member-select" required class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></select>
+            </label>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Loan amount (₹)</span>
+                <input id="loan-issue-amount" type="number" min="500" step="500" value="5000" required oninput="updateLoanPreview()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Issue date</span>
+                <input id="loan-issue-date" type="date" value="2026-12-15" required class="w-full px-gutter-sm py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-mono text-body-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <p id="loan-issue-preview" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Adds ₹150/mo interest (₹350/mo total due with ₹200 share).</p>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-secondary text-light-on-secondary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">request_quote</span>
+              <span data-design-text-token="label-lg">Issue Loan</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Add Member Card -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Add member">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Add Member to Chitti</h2>
+
+          <form onsubmit="addMember(event)" class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Member name</span>
+              <input id="new-member-name" type="text" required placeholder="e.g. Karthik Sharma" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Loan taken (₹, optional)</span>
+              <input id="new-member-loan" type="number" min="0" step="500" value="0" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">₹200 fixed share is applied automatically.</span>
+            </label>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Add Member</span>
+            </button>
+          </form>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Status Toast -->
+    <div id="portal-toast" hidden class="fixed bottom-6 right-6 z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md rounded shadow-md flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+      <span id="portal-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm">Updated</span>
+    </div>
+
+  </div>
+
+  <script>
+    var OPENING_FEE = 500;
+    var MONTHS_PAID = 19; // 15/05/2025 to 15/11/2026
+    var FIXED_SHARE = 200;
+    var PRIOR_SHARE_PER_MEMBER = OPENING_FEE + (MONTHS_PAID * FIXED_SHARE); // ₹4,300
+    var INTEREST_PER_1000 = 30;
+    var activeFilter = 'all';
+    var activeCycleNum = 21;
+
+    var currentMembers = [
+      { id: 1, name: 'Ramesh Kumar (Admin)', phone: '+91 98480 11001', email: 'ramesh.kumar@gmail.com', loan: 10000, paid: true, method: 'UPI' },
+      { id: 2, name: 'Lakshmi Devi', phone: '+91 98480 11002', email: 'lakshmi.devi@gmail.com', loan: 5000, paid: false, method: '' },
+      { id: 3, name: 'Suresh Babu', phone: '+91 98480 11003', email: 'suresh.babu@gmail.com', loan: 0, paid: true, method: 'Cash' },
+      { id: 4, name: 'Anitha Reddy', phone: '+91 98480 11004', email: 'anitha.reddy@gmail.com', loan: 8000, paid: false, method: '' },
+      { id: 5, name: 'Venkatesh Rao', phone: '+91 98480 11005', email: 'venkatesh.rao@gmail.com', loan: 6000, paid: true, method: 'UPI' },
+      { id: 6, name: 'Padma Priya', phone: '+91 98480 11006', email: 'padma.priya@gmail.com', loan: 5000, paid: true, method: 'Bank' },
+      { id: 7, name: 'Kiran Varma', phone: '+91 98480 11007', email: 'kiran.varma@gmail.com', loan: 0, paid: true, method: 'UPI' },
+      { id: 8, name: 'Meena Kumari', phone: '+91 98480 11008', email: 'meena.kumari@gmail.com', loan: 0, paid: false, method: '' },
+      { id: 9, name: 'Srinivasulu G', phone: '+91 98480 11009', email: 'srinivasulu.g@gmail.com', loan: 10000, paid: true, method: 'UPI' },
+      { id: 10, name: 'Kavitha Naidu', phone: '+91 98480 11010', email: 'kavitha.naidu@gmail.com', loan: 0, paid: true, method: 'Cash' },
+      { id: 11, name: 'Prakash Chowdary', phone: '+91 98480 11011', email: 'prakash.c@gmail.com', loan: 4000, paid: false, method: '' },
+      { id: 12, name: 'Swathi Sharma', phone: '+91 98480 11012', email: 'swathi.sharma@gmail.com', loan: 0, paid: true, method: 'UPI' },
+      { id: 13, name: 'Naveen Raju', phone: '+91 98480 11013', email: 'naveen.raju@gmail.com', loan: 0, paid: false, method: '' },
+      { id: 14, name: 'Bhavani Prasad', phone: '+91 98480 11014', email: 'bhavani.prasad@gmail.com', loan: 0, paid: true, method: 'Bank' },
+      { id: 15, name: 'Harish Varma', phone: '+91 98480 11015', email: 'harish.varma@gmail.com', loan: 0, paid: true, method: 'Cash' },
+      { id: 16, name: 'Divya Sri', phone: '+91 98480 11016', email: 'divya.sri@gmail.com', loan: 0, paid: false, method: '' }
+    ];
+
+    var members = currentMembers;
+    var cycleLedgers = { 21: currentMembers };
+
+    var pastCycles = [
+      { num: 1, date: '15/04/2025', pool: 8000, interest: 0, status: 'Settled (Start)' },
+      { num: 2, date: '15/05/2025', pool: 3200, interest: 240, status: 'Settled' },
+      { num: 3, date: '15/06/2025', pool: 3200, interest: 360, status: 'Settled' },
+      { num: 4, date: '15/07/2025', pool: 3200, interest: 450, status: 'Settled' },
+      { num: 5, date: '15/08/2025', pool: 3200, interest: 540, status: 'Settled' },
+      { num: 6, date: '15/09/2025', pool: 3200, interest: 600, status: 'Settled' },
+      { num: 7, date: '15/10/2025', pool: 3200, interest: 720, status: 'Settled' },
+      { num: 8, date: '15/11/2025', pool: 3200, interest: 780, status: 'Settled' },
+      { num: 9, date: '15/12/2025', pool: 3200, interest: 840, status: 'Settled' },
+      { num: 10, date: '15/01/2026', pool: 3200, interest: 900, status: 'Settled' },
+      { num: 11, date: '15/02/2026', pool: 3200, interest: 960, status: 'Settled' },
+      { num: 12, date: '15/03/2026', pool: 3200, interest: 1020, status: 'Settled' },
+      { num: 13, date: '15/04/2026', pool: 3200, interest: 1080, status: 'Settled' },
+      { num: 14, date: '15/05/2026', pool: 3200, interest: 1140, status: 'Settled' },
+      { num: 15, date: '15/06/2026', pool: 3200, interest: 1200, status: 'Settled' },
+      { num: 16, date: '15/07/2026', pool: 3200, interest: 1260, status: 'Settled' },
+      { num: 17, date: '15/08/2026', pool: 3200, interest: 1320, status: 'Settled' },
+      { num: 18, date: '15/09/2026', pool: 3200, interest: 1380, status: 'Settled' },
+      { num: 19, date: '15/10/2026', pool: 3200, interest: 1410, status: 'Settled' },
+      { num: 20, date: '15/11/2026', pool: 3200, interest: 1440, status: 'Settled' }
+    ];
+
+    function getCycleMeta(num) {
+      if (num === 21) return { num: 21, date: '15/12/2026', status: 'Due 15/12' };
+      for (var i = 0; i < pastCycles.length; i++) {
+        if (pastCycles[i].num === num) return pastCycles[i];
+      }
+      return { num: 21, date: '15/12/2026', status: 'Due 15/12' };
+    }
+
+    function getCycleSharePerMember(num) {
+      return num === 1 ? OPENING_FEE : FIXED_SHARE;
+    }
+
+    function getCyclePriorPerMember(num) {
+      if (num <= 1) return 0;
+      return OPENING_FEE + ((num - 2) * FIXED_SHARE);
+    }
+
+    function getCyclePriorTotal(num) {
+      var sum = 0;
+      for (var i = 0; i < pastCycles.length; i++) {
+        if (pastCycles[i].num < num) {
+          sum += pastCycles[i].pool + pastCycles[i].interest;
+        }
+      }
+      return sum;
+    }
+
+    function getCycleMembers(num) {
+      if (cycleLedgers[num]) return cycleLedgers[num];
+      var base = cycleLedgers[21];
+      var meta = getCycleMeta(num);
+      var targetLoanTotal = INTEREST_PER_1000 > 0 ? Math.round(((meta.interest || 0) / INTEREST_PER_1000) * 1000) : 0;
+      var remainingLoan = targetLoanTotal;
+      var methods = ['UPI', 'Cash', 'Bank'];
+      var cloned = [];
+
+      for (var i = 0; i < base.length; i++) {
+        var m = base[i];
+        var assignedLoan = 0;
+        if (num === 20) {
+          assignedLoan = m.loan;
+        } else if (m.loan > 0 && remainingLoan > 0) {
+          assignedLoan = Math.min(m.loan, remainingLoan);
+          remainingLoan -= assignedLoan;
+        }
+        cloned.push({
+          id: m.id,
+          name: m.name,
+          phone: m.phone,
+          email: m.email,
+          loan: assignedLoan,
+          paid: true,
+          method: m.method || methods[i % methods.length],
+          pin: m.pin,
+          locked: m.locked
+        });
+      }
+
+      if (remainingLoan > 0 && cloned.length > 0) {
+        cloned[0].loan += remainingLoan;
+      }
+
+      cycleLedgers[num] = cloned;
+      return cloned;
+    }
+
+    function populateCycleSelect() {
+      var sel = document.getElementById('active-cycle-select');
+      if (!sel) return;
+      var html = '<option value="21">#21 — 15/12/2026 (Current)</option>';
+      for (var i = pastCycles.length - 1; i >= 0; i--) {
+        var c = pastCycles[i];
+        html += '<option value="' + c.num + '">#' + c.num + ' — ' + c.date + '</option>';
+      }
+      sel.innerHTML = html;
+      sel.value = String(activeCycleNum);
+    }
+
+    function switchAdminPage(page) {
+      var pages = ['ledger', 'months', 'notices', 'loans'];
+      for (var i = 0; i < pages.length; i++) {
+        var p = pages[i];
+        var pageEl = document.getElementById('page-' + p);
+        var navEl = document.getElementById('nav-' + p);
+        if (pageEl) pageEl.hidden = (p !== page);
+        if (navEl) {
+          navEl.className = (p === page)
+            ? 'pb-gutter-sm border-b-2 border-light-primary font-label text-label-lg text-light-primary inline-flex items-center gap-gutter-xs'
+            : 'pb-gutter-sm border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center gap-gutter-xs';
+        }
+      }
+      if (page === 'months') {
+        renderMonthlyHistory();
+      }
+    }
+
+    function openMonthLedger(cycleNum) {
+      activeCycleNum = cycleNum;
+      members = getCycleMembers(cycleNum);
+      var sel = document.getElementById('active-cycle-select');
+      if (sel) sel.value = String(cycleNum);
+
+      var meta = getCycleMeta(cycleNum);
+      var banner = document.getElementById('past-month-banner');
+      var bannerText = document.getElementById('past-month-text');
+      if (banner) banner.hidden = (cycleNum === 21);
+      if (bannerText) bannerText.textContent = 'Viewing past month record: ' + meta.date + ' (Cycle #' + meta.num + ')';
+
+      var sharePerMember = getCycleSharePerMember(cycleNum);
+      var priorPerMember = getCyclePriorPerMember(cycleNum);
+      var prevMeta = cycleNum > 1 ? getCycleMeta(cycleNum - 1) : null;
+
+      var titleEl = document.getElementById('ledger-title');
+      var subEl = document.getElementById('ledger-subtitle');
+      var thPrior = document.getElementById('th-prior');
+      var thShare = document.getElementById('th-share');
+
+      if (titleEl) {
+        titleEl.textContent = meta.date + ' Collection Ledger' + (cycleNum < 21 ? ' (Past Record)' : '');
+      }
+      if (subEl) {
+        subEl.textContent = cycleNum === 1
+          ? 'Opening cycle (15/04/2025): ' + formatINR(OPENING_FEE) + ' start fee per member.'
+          : formatINR(OPENING_FEE) + ' start (15/04/25) + ' + (cycleNum - 2) + ' months × ' + formatINR(FIXED_SHARE) + ' = ' + formatINR(priorPerMember) + ' paid till ' + prevMeta.date + '. Due ' + meta.date.slice(0, 5) + ': ' + formatINR(sharePerMember) + ' + ' + formatINR(INTEREST_PER_1000) + '/₹1k interest.';
+      }
+      if (thPrior) {
+        thPrior.textContent = prevMeta ? ('Paid Till ' + prevMeta.date.slice(0, 5)) : 'Prior Paid';
+      }
+      if (thShare) {
+        thShare.textContent = meta.date.slice(0, 5) + ' Share';
+      }
+
+      switchAdminPage('ledger');
+      renderLedger();
+    }
+
+    function populateNoticeRecipients() {
+      var sel = document.getElementById('notice-recipient');
+      if (!sel) return;
+      var cur = sel.value || 'all';
+      var html = '<option value="all">All ' + members.length + ' Members (At Once)</option>' +
+                 '<option value="pending">Pending Members Only</option>';
+      for (var i = 0; i < members.length; i++) {
+        var m = members[i];
+        html += '<option value="' + m.id + '">' + m.name + ' (' + (m.phone || 'No phone') + ')</option>';
+      }
+      sel.innerHTML = html;
+      sel.value = cur;
+    }
+
+    function sendAdminNotice(e) {
+      e.preventDefault();
+      var recipient = document.getElementById('notice-recipient').value;
+      var viaPhone = document.getElementById('notice-via-phone').checked;
+      var viaGmail = document.getElementById('notice-via-gmail').checked;
+      var msg = document.getElementById('notice-message').value.trim();
+      if (!msg) return;
+      if (!viaPhone && !viaGmail) {
+        showToast('Select Phone / SMS or Gmail to send notice');
+        return;
+      }
+
+      var channels = (viaPhone && viaGmail) ? 'Phone & Gmail' : (viaPhone ? 'Phone / SMS' : 'Gmail');
+      var targetLabel = '';
+      if (recipient === 'all') {
+        targetLabel = 'all ' + members.length + ' members';
+      } else if (recipient === 'pending') {
+        var pend = 0;
+        for (var i = 0; i < members.length; i++) if (!members[i].paid) pend++;
+        targetLabel = pend + ' pending members';
+      } else {
+        var idNum = parseInt(recipient, 10);
+        for (var j = 0; j < members.length; j++) {
+          if (members[j].id === idNum) {
+            targetLabel = members[j].name + ' (' + members[j].phone + ', ' + members[j].email + ')';
+            break;
+          }
+        }
+      }
+
+      var logEl = document.getElementById('sent-notices-log');
+      if (logEl) {
+        logEl.innerHTML = '<p class="font-label text-body-sm text-light-secondary">Sent via ' + channels + ' to ' + targetLabel + '</p>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant">"' + msg + '"</p>';
+      }
+      showToast('Notice sent via ' + channels + ' to ' + targetLabel);
+    }
+
+    function getDefaultMethod() {
+      var el = document.getElementById('default-payment-method');
+      return el ? el.value : 'UPI';
+    }
+
+    function calcInterest(loan) {
+      return Math.round((loan / 1000) * INTEREST_PER_1000);
+    }
+
+    function formatINR(num) {
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function updateKPIs() {
+      var sharePerMember = getCycleSharePerMember(activeCycleNum);
+      var meta = getCycleMeta(activeCycleNum);
+      var totalMembers = members.length;
+      var paidCount = 0;
+      var shareCollected = 0;
+      var interestCollected = 0;
+      var totalExpectedInterest = 0;
+
+      for (var i = 0; i < members.length; i++) {
+        var m = members[i];
+        var interest = calcInterest(m.loan);
+        totalExpectedInterest += interest;
+        if (m.paid) {
+          paidCount++;
+          shareCollected += sharePerMember;
+          interestCollected += interest;
+        }
+      }
+
+      if (activeCycleNum < 21) {
+        for (var p = 0; p < pastCycles.length; p++) {
+          if (pastCycles[p].num === activeCycleNum) {
+            pastCycles[p].pool = shareCollected;
+            pastCycles[p].interest = interestCollected;
+            break;
+          }
+        }
+      }
+
+      var monthTotal = shareCollected + interestCollected;
+      var priorTotal = getCyclePriorTotal(activeCycleNum);
+      var cumulativeTotal = priorTotal + monthTotal;
+      var pendingCount = totalMembers - paidCount;
+
+      document.getElementById('kpi-share-collected').textContent = formatINR(shareCollected);
+      document.getElementById('kpi-share-sub').textContent = paidCount + ' of ' + totalMembers + ' paid • ' + formatINR(totalMembers * sharePerMember) + ' target';
+      document.getElementById('kpi-interest-collected').textContent = formatINR(interestCollected);
+      document.getElementById('kpi-interest-sub').textContent = formatINR(totalExpectedInterest) + ' expected (' + formatINR(INTEREST_PER_1000) + ' / ₹1,000)';
+      document.getElementById('kpi-month-total').textContent = formatINR(monthTotal);
+      document.getElementById('kpi-month-sub').textContent = 'Share ' + formatINR(shareCollected) + ' + Interest ' + formatINR(interestCollected);
+      document.getElementById('kpi-cumulative').textContent = formatINR(cumulativeTotal);
+      document.getElementById('kpi-cumulative-sub').textContent = 'Till ' + meta.date + ' (' + formatINR(priorTotal) + ' prior)';
+
+      var reminderEl = document.getElementById('reminder-summary');
+      if (reminderEl) {
+        reminderEl.textContent = pendingCount === 0
+          ? 'All ' + totalMembers + ' members settled for ' + meta.date + '.'
+          : pendingCount + ' members pending for ' + meta.date + ' (' + formatINR(sharePerMember) + ' fixed share + ' + formatINR(INTEREST_PER_1000) + '/₹1,000 loan interest).';
+      }
+    }
+
+    function renderLedger() {
+      var query = (document.getElementById('ledger-search').value || '').toLowerCase();
+      var tbody = document.getElementById('ledger-tbody');
+      var sharePerMember = getCycleSharePerMember(activeCycleNum);
+      var priorPerMember = getCyclePriorPerMember(activeCycleNum);
+      var rowsHtml = '';
+      var count = 0;
+
+      for (var i = 0; i < members.length; i++) {
+        var m = members[i];
+        if (query && m.name.toLowerCase().indexOf(query) === -1) continue;
+        if (activeFilter === 'pending' && m.paid) continue;
+        if (activeFilter === 'borrowers' && m.loan <= 0) continue;
+
+        count++;
+        var interest = calcInterest(m.loan);
+        var totalDue = sharePerMember + interest;
+        var statusBadge = m.paid
+          ? '<span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm">Paid</span>'
+          : '<span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-body-sm">Pending</span>';
+
+        var activeMethod = m.method || 'UPI';
+        var methodCell = m.paid
+          ? '<select aria-label="Payment method for ' + m.name + '" onchange="setPaymentMethod(' + m.id + ', this.value)" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">' +
+              '<option value="UPI"' + (activeMethod === 'UPI' ? ' selected' : '') + '>UPI</option>' +
+              '<option value="Cash"' + (activeMethod === 'Cash' ? ' selected' : '') + '>Cash</option>' +
+              '<option value="Bank"' + (activeMethod === 'Bank' ? ' selected' : '') + '>Bank</option>' +
+            '</select>'
+          : '<span class="font-mono text-body-sm text-light-on-surface-variant">—</span>';
+
+        var closeBtn = m.loan > 0
+          ? '<button type="button" onclick="closeLoan(' + m.id + ')" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-secondary font-label text-body-sm hover:bg-light-surface-container-high">Close Loan</button>'
+          : '';
+
+        var actionBtn = m.paid
+          ? '<button type="button" onclick="togglePaid(' + m.id + ')" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-label text-body-sm hover:bg-light-surface-container-high">Undo</button>'
+          : '<button type="button" onclick="togglePaid(' + m.id + ')" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container">Mark Paid</button>';
+
+        var deleteBtn = '<button type="button" onclick="deleteMember(' + m.id + ')" aria-label="Delete ' + m.name + '" title="Remove member" class="p-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span></button>';
+
+        var contactMeta = (m.phone || '') + (m.email ? ' • ' + m.email : '');
+        var subLine = m.loanNote ? m.loanNote + ' • ' + contactMeta : contactMeta;
+        var memberCell = '<div class="max-w-[165px]"><span>' + m.name + '</span><p class="font-body text-body-sm text-light-on-surface-variant break-words">' + subLine + '</p></div>';
+
+        var loanInputCell = '<input type="number" min="0" step="500" value="' + m.loan + '" aria-label="Loan taken for ' + m.name + '" onchange="updateMemberLoan(' + m.id + ', this.value)" class="w-20 px-gutter-xs py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low font-mono text-body-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">';
+
+        rowsHtml += '<tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">' +
+          '<td class="py-gutter-md px-gutter-md font-label text-body-md text-light-on-surface">' + memberCell + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm font-mono text-body-md text-light-on-surface-variant text-right tabular-nums">' + formatINR(priorPerMember) + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm font-mono text-body-md text-light-on-surface text-right tabular-nums">' + formatINR(sharePerMember) + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm text-right">' + loanInputCell + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm font-mono text-body-md text-light-on-surface text-right tabular-nums">' + formatINR(interest) + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm font-mono text-label-lg text-light-on-surface text-right tabular-nums">' + formatINR(totalDue) + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm">' + statusBadge + '</td>' +
+          '<td class="py-gutter-md px-gutter-sm">' + methodCell + '</td>' +
+          '<td class="py-gutter-md px-gutter-md text-right"><div class="inline-flex items-center justify-end gap-gutter-xs">' + closeBtn + actionBtn + deleteBtn + '</div></td>' +
+          '</tr>';
+      }
+
+      tbody.innerHTML = rowsHtml;
+      document.getElementById('visible-count').textContent = count + (count === 1 ? ' member' : ' members');
+      updateKPIs();
+      populateLoanMemberSelect();
+      populateNoticeRecipients();
+      populatePasswordMemberSelect();
+    }
+
+    function populatePasswordMemberSelect() {
+      var sel = document.getElementById('pwd-member-select');
+      if (!sel) return;
+      var cur = sel.value;
+      var html = '';
+      for (var i = 0; i < members.length; i++) {
+        var m = members[i];
+        html += '<option value="' + m.id + '">' + m.name + (m.locked ? ' (Locked)' : '') + '</option>';
+      }
+      sel.innerHTML = html;
+      if (cur) sel.value = cur;
+      loadSelectedMemberPassword();
+    }
+
+    function loadSelectedMemberPassword() {
+      var sel = document.getElementById('pwd-member-select');
+      if (!sel || !sel.value) return;
+      var id = parseInt(sel.value, 10);
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          document.getElementById('pwd-new-input').value = members[i].pin || String(1000 + (id * 317) % 9000);
+          var locked = !!members[i].locked;
+          document.getElementById('pwd-locked-toggle').checked = locked;
+          var badge = document.getElementById('pwd-status-badge');
+          if (locked) {
+            badge.className = 'inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-body-sm';
+            badge.textContent = 'Locked';
+          } else {
+            badge.className = 'inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm';
+            badge.textContent = 'Active';
+          }
+          break;
+        }
+      }
+    }
+
+    function generateRandomPin() {
+      document.getElementById('pwd-new-input').value = String(Math.floor(1000 + Math.random() * 9000));
+    }
+
+    function saveMemberPassword(e) {
+      e.preventDefault();
+      var sel = document.getElementById('pwd-member-select');
+      var id = parseInt(sel.value, 10);
+      var newPin = document.getElementById('pwd-new-input').value.trim();
+      var locked = document.getElementById('pwd-locked-toggle').checked;
+      if (!newPin) return;
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          members[i].pin = newPin;
+          members[i].locked = locked;
+          showToast('Updated password for ' + members[i].name + (locked ? ' (Account Locked)' : ''));
+          break;
+        }
+      }
+      populatePasswordMemberSelect();
+    }
+
+    function deleteMember(id) {
+      var removedName = '';
+      var next = [];
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          removedName = members[i].name;
+        } else {
+          next.push(members[i]);
+        }
+      }
+      if (!removedName) return;
+      members = next;
+      cycleLedgers[activeCycleNum] = next;
+      if (activeCycleNum === 21) currentMembers = next;
+      renderLedger();
+      renderMonthlyHistory();
+      showToast('Removed ' + removedName + ' from Chitti group');
+    }
+
+    function applyMoneyRules() {
+      var shareVal = parseFloat(document.getElementById('rule-share').value);
+      var intVal = parseFloat(document.getElementById('rule-interest').value);
+      var openVal = parseFloat(document.getElementById('rule-opening').value);
+      FIXED_SHARE = isNaN(shareVal) ? 0 : Math.max(0, shareVal);
+      INTEREST_PER_1000 = isNaN(intVal) ? 0 : Math.max(0, intVal);
+      OPENING_FEE = isNaN(openVal) ? 0 : Math.max(0, openVal);
+      PRIOR_SHARE_PER_MEMBER = OPENING_FEE + (MONTHS_PAID * FIXED_SHARE);
+
+      var calcShareEl = document.getElementById('calc-share');
+      var calcRateEl = document.getElementById('calc-rate-badge');
+      if (calcShareEl) calcShareEl.textContent = formatINR(FIXED_SHARE);
+      if (calcRateEl) calcRateEl.textContent = formatINR(INTEREST_PER_1000) + ' / ₹1,000';
+
+      updateCalculator();
+      updateLoanPreview();
+      openMonthLedger(activeCycleNum);
+      renderMonthlyHistory();
+    }
+
+    function updateMemberLoan(id, val) {
+      var newLoan = Math.max(0, parseFloat(val) || 0);
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          members[i].loan = newLoan;
+          members[i].loanNote = newLoan === 0 ? 'Loan adjusted to ₹0' : 'Loan updated to ' + formatINR(newLoan);
+          showToast(members[i].name + ' loan updated to ' + formatINR(newLoan));
+          break;
+        }
+      }
+      renderLedger();
+    }
+
+    function setPaymentMethod(id, method) {
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          members[i].method = method;
+          showToast(members[i].name + ' payment method set to ' + method);
+          break;
+        }
+      }
+    }
+
+    function togglePaid(id) {
+      var method = getDefaultMethod();
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id) {
+          members[i].paid = !members[i].paid;
+          members[i].method = members[i].paid ? method : '';
+          showToast(members[i].name + (members[i].paid ? ' marked paid via ' + method : ' marked pending'));
+          break;
+        }
+      }
+      renderLedger();
+    }
+
+    function closeLoan(id) {
+      var method = getDefaultMethod();
+      var sharePerMember = getCycleSharePerMember(activeCycleNum);
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === id && members[i].loan > 0) {
+          var fullPayoff = members[i].loan + calcInterest(members[i].loan) + sharePerMember;
+          members[i].loan = 0;
+          members[i].paid = true;
+          members[i].method = method;
+          members[i].closedCount = (members[i].closedCount || 0) + 1;
+          members[i].loanNote = 'Loan closed • ₹200/mo share only';
+          showToast(members[i].name + ' paid ' + formatINR(fullPayoff) + ' via ' + method + ' — loan closed (next months: ₹200/mo)');
+          break;
+        }
+      }
+      renderLedger();
+    }
+
+    function markAllPaid() {
+      var method = getDefaultMethod();
+      for (var i = 0; i < members.length; i++) {
+        if (!members[i].paid) {
+          members[i].paid = true;
+          members[i].method = method;
+        }
+      }
+      renderLedger();
+      showToast('All pending shares settled via ' + method);
+    }
+
+    function setFilter(filter) {
+      activeFilter = filter;
+      var ids = ['all', 'pending', 'borrowers'];
+      for (var i = 0; i < ids.length; i++) {
+        var btn = document.getElementById('filter-' + ids[i]);
+        if (ids[i] === filter) {
+          btn.className = 'px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm shadow-sm';
+        } else {
+          btn.className = 'px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm hover:text-light-on-surface';
+        }
+      }
+      renderLedger();
+    }
+
+    function updateCalculator() {
+      var loan = parseFloat(document.getElementById('calc-loan').value) || 0;
+      if (loan < 0) loan = 0;
+      var interest = calcInterest(loan);
+      var total = FIXED_SHARE + interest;
+      var payoff = loan + total;
+      document.getElementById('calc-interest').textContent = formatINR(interest);
+      document.getElementById('calc-total').textContent = formatINR(total);
+      document.getElementById('calc-payoff').textContent = formatINR(payoff);
+    }
+
+    function populateLoanMemberSelect() {
+      var select = document.getElementById('loan-member-select');
+      if (!select) return;
+      var currentVal = select.value;
+      var opts = '';
+      for (var i = 0; i < members.length; i++) {
+        var m = members[i];
+        var label = m.name + (m.loan > 0 ? ' (Current: ' + formatINR(m.loan) + ')' : '');
+        opts += '<option value="' + m.id + '">' + label + '</option>';
+      }
+      select.innerHTML = opts;
+      if (currentVal) select.value = currentVal;
+    }
+
+    function updateLoanPreview() {
+      var amt = parseFloat(document.getElementById('loan-issue-amount').value) || 0;
+      if (amt < 0) amt = 0;
+      var interest = calcInterest(amt);
+      var due = FIXED_SHARE + interest;
+      document.getElementById('loan-issue-preview').textContent =
+        'Adds ' + formatINR(interest) + '/mo interest (' + formatINR(due) + '/mo total due with ₹200 share).';
+    }
+
+    function recordNewLoan(e) {
+      e.preventDefault();
+      var memberId = parseInt(document.getElementById('loan-member-select').value, 10);
+      var amount = parseFloat(document.getElementById('loan-issue-amount').value) || 0;
+      var dateStr = document.getElementById('loan-issue-date').value || '2026-12-15';
+      if (!memberId || amount <= 0) return;
+
+      for (var i = 0; i < members.length; i++) {
+        if (members[i].id === memberId) {
+          var wasClosed = (members[i].closedCount || 0) > 0 && members[i].loan === 0;
+          members[i].loan += amount;
+          members[i].paid = false;
+          var newInterest = calcInterest(members[i].loan);
+          var parts = dateStr.split('-');
+          var formattedDate = parts.length === 3 ? parts[2] + '/' + parts[1] + '/' + parts[0] : dateStr;
+          members[i].loanNote = wasClosed
+            ? 'New loan #' + (members[i].closedCount + 1) + ' taken ' + formattedDate
+            : 'Loan taken ' + formattedDate;
+          showToast('Issued ' + formatINR(amount) + ' to ' + members[i].name + ' (' + formattedDate + ') • Interest ' + formatINR(newInterest) + '/mo');
+          break;
+        }
+      }
+      renderLedger();
+      populateLoanMemberSelect();
+    }
+
+    function addMember(e) {
+      e.preventDefault();
+      var nameInput = document.getElementById('new-member-name');
+      var loanInput = document.getElementById('new-member-loan');
+      var name = nameInput.value.trim();
+      var loan = parseFloat(loanInput.value) || 0;
+      if (!name) return;
+      members.unshift({
+        id: Date.now(),
+        name: name,
+        loan: Math.max(0, loan),
+        paid: false
+      });
+      nameInput.value = '';
+      loanInput.value = '0';
+      renderLedger();
+      showToast('Added ' + name + ' to Chitti group');
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      var toast = document.getElementById('portal-toast');
+      document.getElementById('portal-toast-text').textContent = msg;
+      toast.hidden = false;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() { toast.hidden = true; }, 2600);
+    }
+
+    function getPriorTotal() {
+      var sum = 0;
+      for (var i = 0; i < pastCycles.length; i++) {
+        sum += pastCycles[i].pool + pastCycles[i].interest;
+      }
+      return sum;
+    }
+
+    function updatePastCycle(num, field, value) {
+      for (var i = 0; i < pastCycles.length; i++) {
+        if (pastCycles[i].num === num) {
+          if (field === 'pool' || field === 'interest') {
+            pastCycles[i][field] = Math.max(0, parseFloat(value) || 0);
+          } else if (field === 'status') {
+            pastCycles[i].status = value;
+          }
+          showToast('Updated #' + num + ' (' + pastCycles[i].date + ') record');
+          break;
+        }
+      }
+      renderMonthlyHistory();
+      updateKPIs();
+    }
+
+    function renderMonthlyHistory() {
+      var sharePaidNow = 0;
+      var interestPaidNow = 0;
+      for (var mIdx = 0; mIdx < currentMembers.length; mIdx++) {
+        if (currentMembers[mIdx].paid) {
+          sharePaidNow += FIXED_SHARE;
+          interestPaidNow += calcInterest(currentMembers[mIdx].loan);
+        }
+      }
+
+      var cycles = [];
+      for (var p = 0; p < pastCycles.length; p++) {
+        cycles.push({
+          num: pastCycles[p].num,
+          date: pastCycles[p].date,
+          pool: pastCycles[p].pool,
+          interest: pastCycles[p].interest,
+          status: pastCycles[p].status
+        });
+      }
+      cycles.push({ num: 21, date: '15/12/2026', pool: sharePaidNow, interest: interestPaidNow, status: 'Due 15/12' });
+
+      var runningTotal = 0;
+      for (var k = 0; k < cycles.length; k++) {
+        cycles[k].monthTotal = cycles[k].pool + cycles[k].interest;
+        runningTotal += cycles[k].monthTotal;
+        cycles[k].tillDate = runningTotal;
+      }
+
+      var html = '';
+      for (var i = cycles.length - 1; i >= 0; i--) {
+        var c = cycles[i];
+        var isCurrent = c.num === 21;
+
+        var poolCell = isCurrent
+          ? formatINR(c.pool)
+          : '<input type="number" min="0" step="100" value="' + c.pool + '" aria-label="Share collection for cycle ' + c.num + '" onchange="updatePastCycle(' + c.num + ', \'pool\', this.value)" class="w-24 px-gutter-xs py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low font-mono text-body-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">';
+
+        var intCell = isCurrent
+          ? formatINR(c.interest)
+          : '<input type="number" min="0" step="10" value="' + c.interest + '" aria-label="Interest collection for cycle ' + c.num + '" onchange="updatePastCycle(' + c.num + ', \'interest\', this.value)" class="w-24 px-gutter-xs py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low font-mono text-body-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">';
+
+        var badge = isCurrent
+          ? '<span class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-body-sm">' + c.status + '</span>'
+          : '<select aria-label="Status for cycle ' + c.num + '" onchange="updatePastCycle(' + c.num + ', \'status\', this.value)" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">' +
+              '<option value="Settled"' + (c.status === 'Settled' ? ' selected' : '') + '>Settled</option>' +
+              '<option value="Settled (Start)"' + (c.status === 'Settled (Start)' ? ' selected' : '') + '>Settled (Start)</option>' +
+              '<option value="Partial"' + (c.status === 'Partial' ? ' selected' : '') + '>Partial</option>' +
+              '<option value="Adjusted"' + (c.status === 'Adjusted' ? ' selected' : '') + '>Adjusted</option>' +
+            '</select>';
+
+        var openBtn = '<button type="button" onclick="openMonthLedger(' + c.num + ')" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-body-sm hover:bg-light-surface-container-high">Open Ledger</button>';
+
+        html += '<tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">' +
+          '<td class="py-gutter-md px-gutter-lg font-mono text-body-md text-light-on-surface tabular-nums">#' + c.num + '</td>' +
+          '<td class="py-gutter-md px-gutter-md font-label text-body-md text-light-on-surface tabular-nums">' + c.date + '</td>' +
+          '<td class="py-gutter-md px-gutter-md font-mono text-body-md text-light-on-surface text-right tabular-nums">' + poolCell + '</td>' +
+          '<td class="py-gutter-md px-gutter-md font-mono text-body-md text-light-on-surface-variant text-right tabular-nums">' + intCell + '</td>' +
+          '<td class="py-gutter-md px-gutter-md font-mono text-body-md text-light-on-surface text-right tabular-nums">' + formatINR(c.monthTotal) + '</td>' +
+          '<td class="py-gutter-md px-gutter-md font-mono text-label-lg text-light-primary text-right tabular-nums">' + formatINR(c.tillDate) + '</td>' +
+          '<td class="py-gutter-md px-gutter-md">' + badge + '</td>' +
+          '<td class="py-gutter-md px-gutter-lg text-right">' + openBtn + '</td>' +
+          '</tr>';
+      }
+      document.getElementById('months-tbody').innerHTML = html;
+    }
+
+    function send15thReminder() {
+      var pendingCount = 0;
+      for (var i = 0; i < members.length; i++) {
+        if (!members[i].paid) pendingCount++;
+      }
+      if (pendingCount === 0) {
+        showToast('All ' + members.length + ' members have already paid');
+      } else {
+        showToast('15th reminder sent to ' + pendingCount + ' pending members');
+      }
+    }
+
+    function toggleAutoRemind() {
+      var on = document.getElementById('auto-remind-toggle').checked;
+      showToast(on ? 'Auto-reminder enabled for the 15th of every month' : 'Auto-reminder paused');
+    }
+
+    function applySyncedPayments() {
+      try {
+        var raw = localStorage.getItem('chitti_portal_payments_v1');
+        if (!raw) return;
+        var list = JSON.parse(raw);
+        if (!Array.isArray(list)) return;
+        var updated = false;
+        for (var p = 0; p < list.length; p++) {
+          var item = list[p];
+          for (var i = 0; i < currentMembers.length; i++) {
+            if (currentMembers[i].name === item.name) {
+              currentMembers[i].paid = true;
+              currentMembers[i].method = item.method || 'UPI';
+              if (item.loanClosed) currentMembers[i].loan = 0;
+              updated = true;
+              break;
+            }
+          }
+        }
+        if (updated && activeCycleNum === 21) renderLedger();
+      } catch (err) {}
+    }
+
+    window.addEventListener('storage', function(e) {
+      if (e.key === 'chitti_portal_payments_v1') applySyncedPayments();
+    });
+
+    populateCycleSelect();
+    openMonthLedger(21);
+    applySyncedPayments();
+    renderMonthlyHistory();
+    updateCalculator();
+  </script>
+
+
+</body></html>

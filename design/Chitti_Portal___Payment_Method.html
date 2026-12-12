@@ -1,0 +1,624 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitti Portal — Payment Method</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9e1a56758118c2a7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2A14B4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4338CA',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006C4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#82F5C1',
+        'light-on-secondary-container': '#005137',
+        'light-tertiary': '#692400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#8F3400',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B23',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E4',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FE',
+        'light-surface-container': '#F0ECF8',
+        'light-surface-container-high': '#EAE6F3',
+        'light-surface-container-highest': '#E4E1ED',
+        'light-on-surface': '#1B1B23',
+        'light-surface-variant': '#E4E0F3',
+        'light-on-surface-variant': '#464554',
+        'light-outline': '#777586',
+        'light-outline-variant': '#C7C4D7',
+        'light-inverse-surface': '#302F39',
+        'light-inverse-on-surface': '#F3EFFB',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1F00A4',
+        'dark-primary-container': '#4338CA',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#68DBA9',
+        'dark-on-secondary': '#003825',
+        'dark-secondary-container': '#25A475',
+        'dark-on-secondary-container': '#002114',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-tertiary-container': '#8F3400',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E4E1ED',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D15',
+        'dark-surface-container-low': '#1B1B23',
+        'dark-surface-container': '#1F1F27',
+        'dark-surface-container-high': '#2A2932',
+        'dark-surface-container-highest': '#35343D',
+        'dark-on-surface': '#E4E1ED',
+        'dark-surface-variant': '#464554',
+        'dark-on-surface-variant': '#C7C4D7',
+        'dark-outline': '#918FA0',
+        'dark-outline-variant': '#464554',
+        'dark-inverse-surface': '#E4E1ED',
+        'dark-inverse-on-surface': '#302F39',
+        'dark-inverse-primary': '#5148D7',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../chitti-portal/ChittiPortalDashboard.html" class="inline-flex items-center justify-center w-9 h-9 bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant rounded transition-colors duration-state-change hover:bg-light-surface-container-high hover:text-light-on-surface" aria-label="Back to ledger">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Select Payment Method</h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Chitti Admin Portal • 15/12/2026 Collection</p>
+        </div>
+      </div>
+
+      <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-full font-label text-body-sm">
+        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">event</span>
+        <span data-design-text-token="body-sm">Due 15/12/2026</span>
+      </span>
+    </header>
+
+    <!-- Main Two-Column Content -->
+    <main class="flex-1 max-w-5xl w-full mx-auto p-gutter-xl pb-24 grid grid-cols-1 lg:grid-cols-[1fr_360px] gap-gutter-xl items-start">
+
+      <!-- Left: Payment Method Options & Details -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg" aria-label="Choose payment method">
+        <div>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Choose Payment Mode</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Select how the member is paying this month&#39;s share, interest, or full loan payoff.</p>
+        </div>
+
+        <!-- Method Cards -->
+        <div class="flex flex-col gap-gutter-md" role="radiogroup" aria-label="Payment method options">
+
+          <button id="method-card-UPI" type="button" onclick="selectMethod(&#39;UPI&#39;)" class="w-full text-left p-gutter-lg rounded-md border-2 border-light-primary bg-light-surface-container-low flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_2</span>
+              </div>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">UPI (GPay / PhonePe / Paytm)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Instant transfer to admin UPI ID with UTR tracking</p>
+              </div>
+            </div>
+            <span id="method-check-UPI" class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">radio_button_checked</span>
+          </button>
+
+          <button id="method-card-Cash" type="button" onclick="selectMethod(&#39;Cash&#39;)" class="w-full text-left p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+              </div>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cash (Hand-to-Hand)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Direct cash collected by Ramesh Kumar (Admin)</p>
+              </div>
+            </div>
+            <span id="method-check-Cash" class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+
+          <button id="method-card-Bank" type="button" onclick="selectMethod(&#39;Bank&#39;)" class="w-full text-left p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+              </div>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bank Transfer (IMPS / NEFT)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Direct deposit to Chitti pool bank account</p>
+              </div>
+            </div>
+            <span id="method-check-Bank" class="material-symbols-outlined text-[22px] text-light-on-surface-variant" aria-hidden="true">radio_button_unchecked</span>
+          </button>
+
+        </div>
+
+        <!-- Method-Specific Details Form -->
+        <form onsubmit="confirmPayment(event)" class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+
+          <!-- UPI Details -->
+          <div id="details-UPI" class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-[148px_1fr] gap-gutter-md items-center">
+              <!-- QR Place -->
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="w-36 h-36 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xs flex items-center justify-center overflow-hidden">
+                  <div id="upi-qr-svg" class="w-full h-full flex items-center justify-center" aria-label="UPI QR code"></div>
+                  <img id="custom-qr-img" hidden alt="Uploaded UPI QR code" class="w-full h-full object-contain">
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <label class="cursor-pointer inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-primary hover:bg-light-surface-container-high">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">upload</span>
+                    <span>Upload QR</span>
+                    <input id="qr-upload-input" type="file" accept="image/*" onchange="handleQrUpload(event)" class="sr-only">
+                  </label>
+                  <button id="clear-qr-btn" type="button" hidden onclick="clearCustomQr()" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface-variant hover:bg-light-surface-container-high">Reset</button>
+                </div>
+              </div>
+
+              <!-- UPI ID & Verified Name -->
+              <div class="flex flex-col gap-gutter-sm">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">My UPI ID</span>
+                  <div class="flex items-center gap-gutter-xs">
+                    <input id="custom-upi-input" type="text" value="ramesh.chitti@okicici" placeholder="yourname@okicici" class="flex-1 min-w-0 px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <button type="button" onclick="updateUpiId()" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container shrink-0">Save</button>
+                    <button type="button" onclick="copyUpiId()" aria-label="Copy UPI ID" title="Copy UPI ID" class="p-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-high hover:text-light-on-surface shrink-0">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                    </button>
+                  </div>
+                </label>
+
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Active UPI ID</span>
+                  <span id="active-upi-display" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">ramesh.chitti@okicici</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Verified Name</span>
+                  <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-secondary">Ramesh Kumar (Admin)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-wrap items-center gap-gutter-xs">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mr-auto">Pay with app:</span>
+              <button type="button" onclick="launchUpiApp(&#39;GPay&#39;)" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface hover:bg-light-surface-container-high">GPay</button>
+              <button type="button" onclick="launchUpiApp(&#39;PhonePe&#39;)" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface hover:bg-light-surface-container-high">PhonePe</button>
+              <button type="button" onclick="launchUpiApp(&#39;Paytm&#39;)" class="px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-body-sm text-light-on-surface hover:bg-light-surface-container-high">Paytm</button>
+            </div>
+          </div>
+
+          <!-- Cash Details -->
+          <div id="details-Cash" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Collected By</span>
+              <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Ramesh Kumar (Admin)</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Receipt Date</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">15/12/2026</span>
+            </div>
+          </div>
+
+          <!-- Bank Details -->
+          <div id="details-Bank" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Account Number</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">391048210045 (SBI)</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IFSC Code</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface">SBIN0004120</span>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span id="ref-label" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">UPI Reference ID</span>
+            <input id="payment-ref-input" type="text" placeholder="e.g. 634918274512" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+            <span id="confirm-btn-label" data-design-text-token="label-lg">Confirm ₹350 via UPI</span>
+          </button>
+
+        </form>
+      </section>
+
+      <!-- Right: Payment Summary Card -->
+      <aside class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md" aria-label="Payment summary">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Payment Summary</h2>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-label text-body-sm text-light-on-surface">Pending Member</span>
+          <select id="summary-member" onchange="updateSummary()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="Lakshmi Devi|5000">Lakshmi Devi (Loan: ₹5,000)</option>
+            <option value="Anitha Reddy|8000">Anitha Reddy (Loan: ₹8,000)</option>
+            <option value="Prakash Chowdary|4000">Prakash Chowdary (Loan: ₹4,000)</option>
+            <option value="Meena Kumari|0">Meena Kumari (No Loan)</option>
+            <option value="Naveen Raju|0">Naveen Raju (No Loan)</option>
+            <option value="Divya Sri|0">Divya Sri (No Loan)</option>
+          </select>
+        </label>
+
+        <!-- Settlement Type Toggle -->
+        <div id="settlement-toggle-wrap" class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container p-gutter-xs rounded-full border border-light-outline-variant">
+          <button id="settle-monthly" type="button" onclick="setSettlementType(&#39;monthly&#39;)" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm transition-colors duration-state-change">Monthly Due</button>
+          <button id="settle-full" type="button" onclick="setSettlementType(&#39;full&#39;)" class="px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm transition-colors duration-state-change hover:text-light-on-surface">Close Loan</button>
+        </div>
+
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fixed monthly share</span>
+            <span data-design-text-token="body-md" class="font-mono text-body-md text-light-on-surface tabular-nums">₹200</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Interest (₹30 / ₹1,000)</span>
+            <span id="summary-interest" data-design-text-token="body-md" class="font-mono text-body-md text-light-on-surface tabular-nums">₹150</span>
+          </div>
+          <div id="summary-principal-row" hidden class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Loan principal payoff</span>
+            <span id="summary-principal" data-design-text-token="body-md" class="font-mono text-body-md text-light-secondary tabular-nums">₹5,000</span>
+          </div>
+          <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Total Payable</span>
+            <span id="summary-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">₹350</span>
+          </div>
+        </div>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fixed rule: ₹200 share + ₹30 per ₹1,000 monthly interest on open principal.</p>
+      </aside>
+
+    </main>
+
+    <!-- Status Toast -->
+    <div id="payment-toast" hidden class="fixed bottom-6 right-6 z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md rounded shadow-md flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+      <span id="payment-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm">Payment recorded</span>
+    </div>
+
+  </div>
+
+  <script>
+    var selectedMethod = 'UPI';
+    var settlementType = 'monthly';
+    var toastTimer = null;
+    var activeUpiId = 'ramesh.chitti@okicici';
+
+    function showToast(msg) {
+      var toast = document.getElementById('payment-toast');
+      document.getElementById('payment-toast-text').textContent = msg;
+      toast.hidden = false;
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() { toast.hidden = true; }, 2800);
+    }
+
+    function renderUpiQr(upiId) {
+      var container = document.getElementById('upi-qr-svg');
+      if (!container) return;
+      var size = 21;
+      var seed = 0;
+      for (var s = 0; s < upiId.length; s++) {
+        seed = ((seed * 31) + upiId.charCodeAt(s)) >>> 0;
+      }
+
+      function isFinder(r, c, fr, fc) {
+        var dr = r - fr;
+        var dc = c - fc;
+        if (dr < 0 || dr > 6 || dc < 0 || dc > 6) return null;
+        if (dr === 0 || dr === 6 || dc === 0 || dc === 6) return true;
+        if (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4) return true;
+        return false;
+      }
+
+      var rects = '';
+      for (var r = 0; r < size; r++) {
+        for (var c = 0; c < size; c++) {
+          var f1 = isFinder(r, c, 0, 0);
+          var f2 = isFinder(r, c, 0, size - 7);
+          var f3 = isFinder(r, c, size - 7, 0);
+          var filled = false;
+          if (f1 !== null) filled = f1;
+          else if (f2 !== null) filled = f2;
+          else if (f3 !== null) filled = f3;
+          else if ((r === 7 && c < 8) || (c === 7 && r < 8) || (r === 7 && c >= size - 8) || (c === size - 8 && r < 8) || (r === size - 8 && c < 8) || (c === 7 && r >= size - 8)) {
+            filled = false;
+          } else if (r === 6 || c === 6) {
+            filled = (r + c) % 2 === 0;
+          } else {
+            var h = ((r * 37 + c * 17 + seed) ^ (seed >>> ((r + c) % 16))) >>> 0;
+            filled = (h % 5) < 2;
+          }
+          if (filled) {
+            rects += '<rect x="' + c + '" y="' + r + '" width="1" height="1" fill="#0F172A"/>';
+          }
+        }
+      }
+
+      container.innerHTML = '<svg viewBox="0 0 21 21" class="w-full h-full" shape-rendering="crispEdges" role="img" aria-label="QR code for ' + upiId + '">' +
+        '<rect width="21" height="21" fill="#FFFFFF"/>' + rects + '</svg>';
+    }
+
+    function updateUpiId() {
+      var input = document.getElementById('custom-upi-input');
+      var val = (input ? input.value : '').trim();
+      if (!val || val.indexOf('@') === -1) {
+        showToast('Enter a valid UPI ID (e.g. name@okicici)');
+        return;
+      }
+      activeUpiId = val;
+      document.getElementById('active-upi-display').textContent = val;
+      renderUpiQr(val);
+      try { localStorage.setItem('chitti_custom_upi_v1', val); } catch (err) {}
+      showToast('Updated UPI ID & QR to ' + val);
+    }
+
+    function copyUpiId() {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(activeUpiId).catch(function() {});
+      }
+      showToast('Copied UPI ID: ' + activeUpiId);
+    }
+
+    function handleQrUpload(e) {
+      var file = e.target.files && e.target.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function(evt) {
+        var img = document.getElementById('custom-qr-img');
+        var svg = document.getElementById('upi-qr-svg');
+        var clearBtn = document.getElementById('clear-qr-btn');
+        img.src = evt.target.result;
+        img.hidden = false;
+        svg.hidden = true;
+        clearBtn.hidden = false;
+        try { localStorage.setItem('chitti_custom_qr_img_v1', evt.target.result); } catch (err) {}
+        showToast('Custom QR code uploaded');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function clearCustomQr() {
+      var img = document.getElementById('custom-qr-img');
+      var svg = document.getElementById('upi-qr-svg');
+      var clearBtn = document.getElementById('clear-qr-btn');
+      var input = document.getElementById('qr-upload-input');
+      img.hidden = true;
+      img.removeAttribute('src');
+      svg.hidden = false;
+      clearBtn.hidden = true;
+      if (input) input.value = '';
+      try { localStorage.removeItem('chitti_custom_qr_img_v1'); } catch (err) {}
+      renderUpiQr(activeUpiId);
+      showToast('Reverted to UPI ID QR');
+    }
+
+    function initCustomUpi() {
+      try {
+        var savedUpi = localStorage.getItem('chitti_custom_upi_v1');
+        if (savedUpi) {
+          activeUpiId = savedUpi;
+          document.getElementById('custom-upi-input').value = savedUpi;
+          document.getElementById('active-upi-display').textContent = savedUpi;
+        }
+        var savedImg = localStorage.getItem('chitti_custom_qr_img_v1');
+        if (savedImg) {
+          var img = document.getElementById('custom-qr-img');
+          img.src = savedImg;
+          img.hidden = false;
+          document.getElementById('upi-qr-svg').hidden = true;
+          document.getElementById('clear-qr-btn').hidden = false;
+        }
+      } catch (err) {}
+      renderUpiQr(activeUpiId);
+    }
+
+    function formatINR(num) {
+      return '₹' + num.toLocaleString('en-IN');
+    }
+
+    function selectMethod(method) {
+      selectedMethod = method;
+      var methods = ['UPI', 'Cash', 'Bank'];
+      for (var i = 0; i < methods.length; i++) {
+        var m = methods[i];
+        var card = document.getElementById('method-card-' + m);
+        var check = document.getElementById('method-check-' + m);
+        var details = document.getElementById('details-' + m);
+        if (m === method) {
+          card.className = 'w-full text-left p-gutter-lg rounded-md border-2 border-light-primary bg-light-surface-container-low flex items-center justify-between gap-gutter-md transition-colors duration-state-change';
+          check.textContent = 'radio_button_checked';
+          check.className = 'material-symbols-outlined text-[22px] text-light-primary';
+          details.hidden = false;
+        } else {
+          card.className = 'w-full text-left p-gutter-lg rounded-md border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-light-surface-container-low';
+          check.textContent = 'radio_button_unchecked';
+          check.className = 'material-symbols-outlined text-[22px] text-light-on-surface-variant';
+          details.hidden = true;
+        }
+      }
+
+      var refLabel = document.getElementById('ref-label');
+      var refInput = document.getElementById('payment-ref-input');
+      if (method === 'UPI') {
+        refLabel.textContent = 'UPI Reference / UTR (optional)';
+        refInput.placeholder = 'e.g. 634918274512';
+      } else if (method === 'Cash') {
+        refLabel.textContent = 'Receipt Note (optional)';
+        refInput.placeholder = 'e.g. Collected at 15/12 meeting';
+      } else {
+        refLabel.textContent = 'IMPS / NEFT Reference (optional)';
+        refInput.placeholder = 'e.g. SBIN263491827';
+      }
+
+      updateSummary();
+    }
+
+    function setSettlementType(type) {
+      settlementType = type;
+      var mBtn = document.getElementById('settle-monthly');
+      var fBtn = document.getElementById('settle-full');
+      if (type === 'monthly') {
+        mBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm transition-colors duration-state-change';
+        fBtn.className = 'px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm transition-colors duration-state-change hover:text-light-on-surface';
+      } else {
+        fBtn.className = 'px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm transition-colors duration-state-change';
+        mBtn.className = 'px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-body-sm transition-colors duration-state-change hover:text-light-on-surface';
+      }
+      updateSummary();
+    }
+
+    function updateSummary() {
+      var val = document.getElementById('summary-member').value.split('|');
+      var loan = parseInt(val[1], 10) || 0;
+      var interest = Math.round((loan / 1000) * 30);
+      var toggleWrap = document.getElementById('settlement-toggle-wrap');
+      var principalRow = document.getElementById('summary-principal-row');
+
+      if (loan <= 0) {
+        toggleWrap.hidden = true;
+        settlementType = 'monthly';
+      } else {
+        toggleWrap.hidden = false;
+      }
+
+      var total = 200 + interest;
+      if (loan > 0 && settlementType === 'full') {
+        total += loan;
+        principalRow.hidden = false;
+        document.getElementById('summary-principal').textContent = formatINR(loan);
+      } else {
+        principalRow.hidden = true;
+      }
+
+      document.getElementById('summary-interest').textContent = formatINR(interest);
+      document.getElementById('summary-total').textContent = formatINR(total);
+      document.getElementById('confirm-btn-label').textContent = 'Confirm ' + formatINR(total) + ' via ' + selectedMethod;
+    }
+
+    function launchUpiApp(appName) {
+      var refInput = document.getElementById('payment-ref-input');
+      var sampleUtr = String(Math.floor(400000000000 + Math.random() * 599999999999));
+      refInput.value = sampleUtr;
+      showToast(appName + ' → ' + activeUpiId + ' (UTR ' + sampleUtr + ') — click Confirm to sync');
+    }
+
+    function confirmPayment(e) {
+      e.preventDefault();
+      var val = document.getElementById('summary-member').value.split('|');
+      var name = val[0];
+      var loan = parseInt(val[1], 10) || 0;
+      var loanClosed = loan > 0 && settlementType === 'full';
+      var totalText = document.getElementById('summary-total').textContent;
+
+      try {
+        var raw = localStorage.getItem('chitti_portal_payments_v1');
+        var list = raw ? JSON.parse(raw) : [];
+        list.push({ name: name, loanClosed: loanClosed, method: selectedMethod, upiId: activeUpiId, ts: Date.now() });
+        localStorage.setItem('chitti_portal_payments_v1', JSON.stringify(list));
+      } catch (err) {}
+
+      showToast(name + ' paid ' + totalText + ' via ' + selectedMethod + ' (auto-synced)');
+    }
+
+    initCustomUpi();
+    updateSummary();
+  </script>
+
+
+
+</body></html>
